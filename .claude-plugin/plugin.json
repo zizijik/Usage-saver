@@ -1,0 +1,1 @@
+{ "name": "usage-saver", "version": "0.8.0", "description": "Blocks oversized image/file Reads with a cheaper alternative, and shows a status note.", "author": { "name": "ATEL" } }
